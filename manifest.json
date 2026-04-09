@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Productivity Manager",
+  "version": "1.0",
+  "description": "Productivity management extension",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage"]
+}
